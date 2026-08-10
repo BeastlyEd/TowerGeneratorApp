@@ -1,0 +1,5 @@
+C:\Users\Crazy\Desktop\TowerGeneratorApp\bin\Release\net8.0\osx-x64\publish\TowerGeneratorApp.pdb
+C:\Users\Crazy\Desktop\TowerGeneratorApp\bin\Release\net8.0\osx-x64\publish\libAvaloniaNative.dylib
+C:\Users\Crazy\Desktop\TowerGeneratorApp\bin\Release\net8.0\osx-x64\publish\libHarfBuzzSharp.dylib
+C:\Users\Crazy\Desktop\TowerGeneratorApp\bin\Release\net8.0\osx-x64\publish\libSkiaSharp.dylib
+C:\Users\Crazy\Desktop\TowerGeneratorApp\bin\Release\net8.0\osx-x64\publish\TowerGeneratorApp

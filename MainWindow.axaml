@@ -1,0 +1,99 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Tower_Builder.MainWindow"
+        Title="Tower Generator - Ed776"
+        Width="400" Height="580"
+        MinWidth="380" MinHeight="420"
+        CanResize="True">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="16" Spacing="8">
+
+            <TextBlock Text="Tower Generator - Ed776" FontSize="18" FontWeight="Bold" Margin="0,0,0,4" />
+
+            <!-- Base Color -->
+            <TextBlock Text="Base Color (RGB)" FontWeight="SemiBold" Margin="0,6,0,0" />
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <NumericUpDown Name="BaseRBox" Width="86" FontSize="15" ShowButtonSpinner="False"
+                               Minimum="0" Maximum="255" Increment="1"
+                               Value="106" FormatString="0" ValueChanged="OnColorChanged" />
+                <NumericUpDown Name="BaseGBox" Width="86" FontSize="15" ShowButtonSpinner="False"
+                               Minimum="0" Maximum="255" Increment="1"
+                               Value="13" FormatString="0" ValueChanged="OnColorChanged" />
+                <NumericUpDown Name="BaseBBox" Width="86" FontSize="15" ShowButtonSpinner="False"
+                               Minimum="0" Maximum="255" Increment="1"
+                               Value="173" FormatString="0" ValueChanged="OnColorChanged" />
+                <Border Name="BaseColorSwatch" Width="32" Height="32" CornerRadius="4"
+                        BorderBrush="Gray" BorderThickness="1" />
+            </StackPanel>
+
+            <!-- Top Color -->
+            <TextBlock Text="Top Color (RGB)" FontWeight="SemiBold" Margin="0,6,0,0" />
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <NumericUpDown Name="TopRBox" Width="86" FontSize="15" ShowButtonSpinner="False"
+                               Minimum="0" Maximum="255" Increment="1"
+                               Value="181" FormatString="0" ValueChanged="OnColorChanged" />
+                <NumericUpDown Name="TopGBox" Width="86" FontSize="15" ShowButtonSpinner="False"
+                               Minimum="0" Maximum="255" Increment="1"
+                               Value="126" FormatString="0" ValueChanged="OnColorChanged" />
+                <NumericUpDown Name="TopBBox" Width="86" FontSize="15" ShowButtonSpinner="False"
+                               Minimum="0" Maximum="255" Increment="1"
+                               Value="220" FormatString="0" ValueChanged="OnColorChanged" />
+                <Border Name="TopColorSwatch" Width="32" Height="32" CornerRadius="4"
+                        BorderBrush="Gray" BorderThickness="1" />
+            </StackPanel>
+
+            <TextBlock Text="Floors" Margin="0,6,0,0" />
+            <NumericUpDown Name="FloorsBox" Minimum="1" Maximum="10000" Value="50" Increment="1" />
+
+            <TextBlock Text="Wall Width" />
+            <NumericUpDown Name="WallWidthBox" Minimum="0.1" Maximum="10000" Value="100" Increment="1" />
+
+            <TextBlock Text="Wall Height" />
+            <NumericUpDown Name="WallHeightBox" Minimum="0.1" Maximum="10000" Value="10" Increment="1" />
+
+            <CheckBox Name="FrontTransparentBox" Content="Front face transparent" IsChecked="True" Margin="0,4,0,0" />
+
+            <Button Name="GenerateButton" Content="Generate &amp; Copy to Clipboard"
+                    Click="OnGenerateClick"
+                    HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
+                    Margin="0,10,0,0" Padding="0,8" />
+
+            <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,6,0,0" HorizontalAlignment="Center">
+
+                <Button Name="GuideButton" Content="Guide">
+                    <Button.Flyout>
+                        <Flyout Placement="Top">
+                            <StackPanel Width="280" Spacing="8">
+                                <ScrollViewer MaxHeight="280">
+                                    <TextBlock Name="GuideText" TextWrapping="Wrap"
+                                               Text="After inputing your desired values, click generate and open up the .json of the project you want to add the tower to. Go the the bottom of 'Parts': [], add a comma on the last entry and paste the tower!"/>
+                                </ScrollViewer>
+                                <Button Name="GuideYoutubeLinkButton" Content="Youtube Tutorial Link"
+                                        Click="OnGuideYoutubeClick" HorizontalAlignment="Left" />
+                            </StackPanel>
+                        </Flyout>
+                    </Button.Flyout>
+                </Button>
+
+                <Button Name="CreditsButton" Content="Credits">
+                    <Button.Flyout>
+                        <Flyout Placement="Top">
+                            <StackPanel Width="240" Spacing="8">
+                                <TextBlock Text="Credits" FontWeight="Bold" />
+                                <TextBlock Name="CreditsUsernameText" TextWrapping="Wrap"
+                                           Text="Vortex: Ed776 (Follow Please!)" />
+                                <Button Name="YoutubeLinkButton" Content="YouTube Channel"
+                                        Click="OnYoutubeClick" HorizontalAlignment="Left" />
+                            </StackPanel>
+                        </Flyout>
+                    </Button.Flyout>
+                </Button>
+
+            </StackPanel>
+
+            <TextBlock Name="StatusText" Text=" " Foreground="Gray" Margin="0,6,0,0" />
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
