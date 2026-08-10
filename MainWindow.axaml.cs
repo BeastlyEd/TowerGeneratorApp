@@ -10,11 +10,9 @@ namespace Tower_Builder
 {
     public partial class MainWindow : Window
     {
-        // TODO: replace with your actual channel URL
         private const string YoutubeUrl = "https://www.youtube.com/@ed__776";
 
-        // TODO: replace with your actual tutorial video URL
-        private const string YoutubeTutorialUrl = "https://www.youtube.com/watch?v=YOUR_TUTORIAL_VIDEO_ID";
+        private const string YoutubeTutorialUrl = "https://www.youtube.com/watch?v=FmAMLVErbsA";
 
         public MainWindow()
         {
